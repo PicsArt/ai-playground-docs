@@ -175,3 +175,12 @@ git push origin master             # GitHub wikis use the 'master' branch
 `scripts/build-wiki.py` strips VitePress frontmatter, rewrites `/guide` and `/reference`
 links to wiki page names, converts `:::tip/warning` containers to blockquotes, and replaces
 the `<ModelCatalog>` / `<ProviderGrid>` components with static tables built from the data JSON.
+
+## License
+
+Original documentation text is **CC BY 4.0**; original code examples and
+supporting tooling are **MIT**. See [LICENSING.md](LICENSING.md) for exact scope,
+attribution, and exclusions, [LICENSE](LICENSE) for CC BY 4.0, and
+[LICENSE-MIT](LICENSE-MIT) for MIT. Brand/media assets and third-party material
+are excluded. These licenses do not change the hosted service's terms or
+license its backend implementation.
