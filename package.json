@@ -2,7 +2,7 @@
   "name": "ai-playground-docs",
   "version": "0.1.0",
   "private": true,
-  "description": "Public developer & consumer docs for Picsart AI Playground — gen-ai CLI and MCP server reference.",
+  "description": "Public developer & consumer docs for Picsart AI Playground \u2014 gen-ai CLI and MCP server reference.",
   "type": "module",
   "scripts": {
     "dev": "vitepress dev",
@@ -19,5 +19,6 @@
   "devDependencies": {
     "@picsart/ai-sdk": "7.0.0",
     "vitepress": "^1.6.3"
-  }
+  },
+  "license": "CC-BY-4.0 AND MIT"
 }
